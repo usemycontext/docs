@@ -2,7 +2,7 @@
 title: Connect your client
 description: Setup steps for every supported client - Claude, ChatGPT, Gemini, Claude Code, Cursor, VS Code, Codex CLI, Cline, Gemini CLI, Goose, OpenCode, Zed, Orca, Antigravity, Apple Shortcuts, Linear, and any other MCP client - all doors into the same one server.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 You are on step 3 of three: **sign in**, **add context**, **connect**. If you have not done the first two, start at [Getting started](https://usemycontext.ai/docs/getting-started).

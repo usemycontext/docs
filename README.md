@@ -18,6 +18,7 @@ files, and a shared context. Docs: https://usemycontext.ai/docs
 | [basics.md](./basics.md) | New to this? MCP, context layers, and why you do not need to be a developer |
 | [getting-started.md](./getting-started.md) | Create an account and make your first connection |
 | [add-context.md](./add-context.md) | What you can add (facts, files, calendars, copied-in storage), projects and @handles, who can see each project |
+| [clouds.md](./clouds.md) | Let your AI read Dropbox, Google Drive, kDrive and Notion where they are, plus calendars by private link, on every plan |
 | [connect.md](./connect.md) | Exact connect steps for Claude, Claude Code, Cursor, ChatGPT, and any MCP client |
 | [tools.md](./tools.md) | The thirteen MCP tools, what each does, and the scope it requires |
 | [folder-mapping.md](./folder-mapping.md) | Bind a folder to one of your projects with a `.umc` marker (needs our plugin for your coding tool) |

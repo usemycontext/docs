@@ -40,6 +40,7 @@ Using Claude on the web or desktop? That listing is our Community-tier Claude Di
 2. Approve the OAuth screen that opens in your browser.
 3. Your profile starts empty, and your AI sets it up right there in the chat: it first helps with whatever you came for, then makes one offer in your language, either a short draft of what it already knows about you to okay with one yes or, if it knows nothing yet, one easy question (what you do and what you are working on right now). On a private profile you have not shared, what you okay or answer saves straight to your profile, where you can edit or delete it any time (anything else your AI suggests later waits for your approval). Not in the mood? Say no and build it later at [usemycontext.ai](https://usemycontext.ai) instead: answer a short personalized interview, upload your documents, or connect your web presence - you review and approve what goes in either way. Files, uploads and settings always live at [usemycontext.ai](https://usemycontext.ai).
 4. From then on, every conversation in that client starts with your context. Ask it what it knows about you to see the profile in action.
+5. After connecting, add your clouds: on the Cloud page, press **+ Add a cloud** and connect Dropbox, Google Drive, kDrive or Notion, on every plan. How: [Clouds](https://usemycontext.ai/docs/clouds).
 
 Each connection appears on your Connect page, where you can revoke it (or all clients at once) at any time.
 

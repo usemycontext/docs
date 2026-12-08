@@ -87,7 +87,7 @@ Per-client setup steps are in [Connect your client](https://usemycontext.ai/docs
 
 ## The thirteen tools at a glance
 
-A connected AI sees exactly thirteen MCP tools. Twelve are reads (including `search` and `fetch`, thin aliases of `search_files` and `get_file` added for ChatGPT deep-research compatibility); the single write tool files a pending suggestion for you to review. Your setup answers save to your profile; everything else waits for your approval. Full reference: [The thirteen tools](https://usemycontext.ai/docs/tools).
+A connected AI sees exactly thirteen MCP tools. Twelve are reads (including `search` and `fetch`, thin aliases of `search_files` and `get_file` added for ChatGPT deep-research compatibility); the single write tool files a pending suggestion for you to review. Your setup answers save to your profile; everything else waits for your approval (and while a cloud is connected for reading, everything does). Full reference: [The thirteen tools](https://usemycontext.ai/docs/tools).
 
 | Tool | What it does | Access | Scope |
 | --- | --- | --- | --- |
@@ -95,20 +95,21 @@ A connected AI sees exactly thirteen MCP tools. Twelve are reads (including `sea
 | `list_profiles` | Lists your own profiles (projects) with each one's name, @handle, and privacy status, and marks which one a connection reads. Metadata only. | Read | `profile:read` |
 | `info` | Explains what UseMyContext is, what a connection can and cannot do, and where to manage your account. Static public information only. | Read | `profile:read` |
 | `account` | Reports your current plan, projects and storage used against your limits, and where to upgrade. Metadata only. | Read | `profile:read` |
-| `list_files` | Lists your uploaded files (names and metadata only). | Read | `files:read` |
+| `list_files` | Lists your files: uploaded, copied in, or in a cloud you connected for reading (names and metadata only). | Read | `files:read` |
 | `search_files` | Finds your documents by filename or metadata. | Read | `files:read` |
 | `search` | The deep-research alias of `search_files` (ChatGPT's search result shape). | Read | `files:read` |
 | `get_file` | Returns one file's full extracted text, size-guarded. | Read | `files:read` |
 | `fetch` | The deep-research alias of `get_file` (ChatGPT's fetch result shape). | Read | `files:read` |
 | `ask_docs` | Answers from your documents with cited passages. | Read | `docs:read` |
 | `query_table` | Runs exact counts, sums, filters, and grouped totals over one tabular file. | Read | `docs:read` |
-| `suggest_update` | Files a pending suggestion for you to review. Your setup answers save to your profile; everything else waits for your approval. | Write | `updates:write` |
+| `suggest_update` | Files a pending suggestion for you to review. Your setup answers save to your profile; everything else waits for your approval (on an empty profile you can give it in the chat, unless a cloud is connected for reading). | Write | `updates:write` |
 | `shared_context` | Reads context others deliberately shared with you. | Read | `shared:read` |
 
 ## Integration guides and common workflows
 
 - **Create an account and make my first connection**: [Getting started](https://usemycontext.ai/docs/getting-started) - the account comes free with your first OAuth approval, and a read-only demo account lets you look around first.
 - **Put what your AI should know into it**: [Add your context](https://usemycontext.ai/docs/add-context) - facts, a short interview, files, calendars, copied-in storage, projects, and who can see each one.
+- **Let your AI read a cloud**: [Clouds](https://usemycontext.ai/docs/clouds) - Dropbox, Google Drive, kDrive and Notion, plus calendars by private link, on every plan; what works today and what is coming.
 - **Connect a specific client**: [Connect your client](https://usemycontext.ai/docs/connect) - exact steps for Claude (web and desktop), Claude Code, Cursor, ChatGPT (one click from its plugin directory), and any other MCP client.
 - **See what a connected AI can actually do**: [The thirteen tools](https://usemycontext.ai/docs/tools) - every tool, what it does, and the scope it requires.
 - **Point a repo at the right profile**: [Folder mapping (.umc)](https://usemycontext.ai/docs/folder-mapping) - bind a folder to one of your projects, in coding tools with our plugin installed.

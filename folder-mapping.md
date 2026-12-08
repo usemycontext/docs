@@ -3,7 +3,7 @@ title: Folder mapping (.umc)
 description: Bind a repo to one of your projects with a .umc file, so a work folder reads your work profile and a side project reads your personal one. It works where our plugin for your coding tool is installed.
 sidebar:
   label: Folder mapping
-  order: 6
+  order: 7
 ---
 
 A `.umc` file in a repo root binds that folder to one of your projects, so a work repo reads your work profile and a side project reads your personal one:

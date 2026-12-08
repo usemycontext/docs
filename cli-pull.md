@@ -3,7 +3,7 @@ title: Session starter (usemycontext pull)
 description: One command writes your curated context to a local file, so AI tools that read files at startup - Claude Code, agent frameworks, your own scripts - begin every session already knowing you.
 sidebar:
   label: Session starter
-  order: 7
+  order: 8
 ---
 
 Not every AI tool speaks MCP. Plenty of them just read a file when they start up. For those, one command writes your curated context to disk:

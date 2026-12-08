@@ -3,10 +3,10 @@ title: The thirteen tools
 description: The full reference for the thirteen MCP tools a connected AI can call - what each does, whether it reads or writes, and the OAuth scope it requires.
 sidebar:
   label: Tools
-  order: 5
+  order: 6
 ---
 
-A connected AI sees exactly thirteen tools. Twelve are reads; the single write tool files a pending suggestion for you to review. Your setup answers save to your profile; everything else waits for your approval. Two of the reads, `search` and `fetch`, are thin aliases of `search_files` and `get_file`, added for ChatGPT deep-research compatibility - the same data and permissions, returned in the result shape that surface requires.
+A connected AI sees exactly thirteen tools. Twelve are reads; the single write tool files a pending suggestion for you to review. Your setup answers save to your profile; everything else waits for your approval (and while a cloud is connected for reading, everything does). Two of the reads, `search` and `fetch`, are thin aliases of `search_files` and `get_file`, added for ChatGPT deep-research compatibility - the same data and permissions, returned in the result shape that surface requires.
 
 | Tool | What it does | When you would use it | Access | Scope |
 | --- | --- | --- | --- | --- |
@@ -14,14 +14,14 @@ A connected AI sees exactly thirteen tools. Twelve are reads; the single write t
 | `list_profiles` | Lists your own profiles (projects) with each one's name, @handle, and privacy status, and marks which one a connection reads by default (an account-wide connection can read any of them). Metadata only. | Ask which profile this chat is reading - work, personal, or a client. | Read | `profile:read` |
 | `info` | Explains what UseMyContext is, what a connection can and cannot do, and where you go to manage your account. Static public information only, no user data. | "What can you actually do here?" - answered honestly, limits included. | Read | `profile:read` |
 | `account` | Reports your current plan, how many projects and how much storage you are using against your limits, and where to upgrade. Metadata only. | Check how close you are to your storage limit before a big upload. | Read | `profile:read` |
-| `list_files` | Lists your uploaded files (names and metadata only). | Ask what this profile already holds before you add more. | Read | `files:read` |
+| `list_files` | Lists your files: uploaded, copied in, or in a cloud you connected for reading (names and metadata only). | Ask what this profile already holds before you add more. | Read | `files:read` |
 | `search_files` | Finds your documents by filename or metadata. | Ask your AI to find that one file you saved five months ago. | Read | `files:read` |
 | `search` | The deep-research alias of `search_files`: the same search, returned in the id/title/url result shape ChatGPT deep research requires. | ChatGPT deep research finds your files the way Claude does. | Read | `files:read` |
 | `get_file` | Returns a file's full extracted text, size-guarded. | Have it read the whole brief before it drafts a word. | Read | `files:read` |
 | `fetch` | The deep-research alias of `get_file`: the same full-text read (same audit, same size guard), returned in the id/title/text shape ChatGPT deep research requires. | ChatGPT pulls a full document into a deep-research run. | Read | `files:read` |
-| `ask_docs` | Answers from your documents with cited passages. | "What did we promise the client in March?" - answered with the exact passage. | Read | `docs:read` |
+| `ask_docs` | Answers from your documents with cited passages; results include connected clouds. | "What did we promise the client in March?" - answered with the exact passage. | Read | `docs:read` |
 | `query_table` | Runs exact, deterministic counts, sums, filters, and grouped totals over one tabular file. | "How much did I invoice in Q2?" - counted from the rows, never estimated. | Read | `docs:read` |
-| `suggest_update` | Files a pending suggestion for you to review in the app. Your setup answers save to your profile; everything else waits for your approval. It never touches your files. | Mention you changed roles once. Approve it once. Every AI knows. | Write | `updates:write` |
+| `suggest_update` | Files a pending suggestion for you to review in the app. Your setup answers save to your profile; everything else waits for your approval. While your profile is still empty, you can also give that approval in the chat, when your AI shows you what is waiting. While a cloud is connected for reading, every suggestion waits for your approval in the app. It never touches your files. | Mention you changed roles once. Approve it once. Every AI knows. | Write | `updates:write` |
 | `shared_context` | Reads context others deliberately shared with you: a share, a public or network @handle, or a teammate on an active team plan. | "Brief me on Ana before our call" - from what she chose to share. | Read | `shared:read` |
 
 ## When a connected AI reaches for a tool on its own
