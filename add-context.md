@@ -27,7 +27,7 @@ Drop a file on your Profile page, use Attach file, or press **+ Add files** on t
 
 | File | Notes |
 | --- | --- |
-| PDF | Up to 10 MB each. |
+| PDF | Up to 10 MB each. A scanned PDF (a picture of each page, with no text in it) is stored but not read, and its row says "Scan, text not read". To have a scan read, upload its pages as pictures. |
 | Word (.docx) | Up to 10 MB each. Old .doc files are not supported: save as .docx or PDF first. |
 | Excel (.xlsx) | Up to 2 MB each. Your AI can count, add up and filter the rows of the first sheet exactly. |
 | CSV | Like Excel, your AI can count, add up and filter the rows exactly. |
