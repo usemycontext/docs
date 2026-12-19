@@ -1,7 +1,7 @@
 # UseMyContext documentation
 
-This repository mirrors the documentation for [UseMyContext](https://usemycontext.ai): own your context,
-for every AI app. The rendered, canonical docs live at
+This repository mirrors the documentation for [UseMyContext](https://usemycontext.ai), the AI Context
+Manager you own. The rendered, canonical docs live at
 **[usemycontext.ai/docs](https://usemycontext.ai/docs)** - read them there for the best
 experience (sidebar navigation, working cross-links, search engines and AI crawlers are
 pointed there too).
@@ -26,6 +26,7 @@ files, and a shared context. Docs: https://usemycontext.ai/docs
 | [security.md](./security.md) | OAuth 2.1 with PKCE, per-tool scopes, audited reads, revocation, the blind surface |
 | [plans.md](./plans.md) | What Free, Premium and Team include |
 | [embed.md](./embed.md) | Put your public context card, or the signup widget, on any web page |
+| [cloudflare.md](./cloudflare.md) | Use UseMyContext from a Cloudflare One MCP server portal or Cloudflare's AI Playground |
 
 ## About this mirror
 

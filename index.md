@@ -1,11 +1,13 @@
 ---
 title: Documentation
-description: How to add your context and connect any AI client to UseMyContext over MCP, what the thirteen tools do, folder mapping with .umc, the session-starter CLI, the security model, and plans and limits.
+description: UseMyContext is the AI Context Manager you own. How to add your context, connect any AI client over MCP, the thirteen tools, the CLI, security and plans.
 sidebar:
   label: Overview
 ---
 
 ## Your context, your control
+
+UseMyContext is the [AI Context Manager](https://usemycontext.ai/glossary) you own.
 
 One place holds the working picture of you - who you are, what you are working on, how you like things done - and any AI client reads it over MCP ([the Model Context Protocol](https://modelcontextprotocol.io/)). You write and approve it once; every connected client starts each conversation already knowing it.
 
@@ -117,6 +119,7 @@ A connected AI sees exactly thirteen MCP tools. Twelve are reads (including `sea
 - **Evaluate the security model**: [Security](https://usemycontext.ai/docs/security) - OAuth 2.1 with PKCE, per-tool scopes, audited reads, server-enforced revocation, and the structurally blind public surface, written for IT admins.
 - **Understand plans and limits**: [Plans and limits](https://usemycontext.ai/docs/plans) - what Free and Premium include, and where Teams fits.
 - **Put your public card on a site**: [Embed](https://usemycontext.ai/docs/embed) - a two-line snippet to embed your public context, plus the signup widget, with no tracking.
+- **Use it from Cloudflare**: [Cloudflare](https://usemycontext.ai/docs/cloudflare) - add UseMyContext to a company MCP server portal (Cloudflare One) or try it in Cloudflare's AI Playground.
 
 ## Frequently asked questions
 
