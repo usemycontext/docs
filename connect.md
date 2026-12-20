@@ -59,9 +59,15 @@ What does not work: the Gemini app's own Settings, then Connectors (or Extension
 
 ### Perplexity
 
-Perplexity does take custom remote MCP connectors. Its help centre documents adding one from Account settings, and its changelog puts the feature on the Pro, Max and Enterprise plans, not on Free. On Enterprise an admin decides whether members may add their own remote connectors, and that is off by default.
+Perplexity takes UseMyContext.ai as a plugin. **Connecting it needs a paid Perplexity plan (Pro or Max)**: on Perplexity's free plan the Connect button asks you to upgrade. On Enterprise, an admin decides whether members may add custom plugins and connectors.
 
-What we cannot tell you is whether UseMyContext.ai connects there, because we have not tried it. We publish steps for a client only once one of us has walked them end to end on a real account, and nobody here has a paid Perplexity plan yet. So this section carries no steps rather than a guess. If you are on Pro or Max and you try it, tell us and we will write it up.
+1. In Perplexity, open **Plugins**, press **Add custom**, then **Import plugin or skill from GitHub**.
+2. Paste `https://github.com/usemycontext/perplexity-plugin` and press **Import**.
+3. Open the installed plugin, click the UseMyContext connector, press **Connect** and sign in with your email code.
+
+We have imported the plugin ourselves; we have not yet walked the sign-in end to end on a paid plan, so tell us if anything stops you.
+
+The plugin adds the connector and a skill that tells Perplexity to check your context whenever a question is about you. Perplexity copies a plugin once at import, so to update it, remove it and import again.
 
 ## Coding tools
 
