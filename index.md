@@ -66,7 +66,7 @@ Claude Desktop reads the same block from its config file at `~/Library/Applicati
 
 ## Client compatibility and transport
 
-Every client below reaches the same remote MCP server over Streamable HTTP, the same account, and the same profile. Most sign in over OAuth 2.1 with PKCE (no API key); a few use an access token in an `Authorization: Bearer` header instead.
+Every client below reaches the same remote MCP server over Streamable HTTP, the same account, and the same context. Most sign in over OAuth 2.1 with PKCE (no API key); a few use an access token in an `Authorization: Bearer` header instead.
 
 | Client | Category | Auth |
 | --- | --- | --- |
@@ -118,7 +118,7 @@ A connected AI sees exactly thirteen MCP tools. Twelve are reads (including `sea
 - **Let your AI read a cloud**: [Clouds](https://usemycontext.ai/docs/clouds) - Dropbox, Google Drive, kDrive and Notion, plus calendars by private link, on every plan; what works today and what is coming.
 - **Connect a specific client**: [Connect your client](https://usemycontext.ai/docs/connect) - exact steps for Claude (web and desktop), Claude Code, Cursor, ChatGPT (one click from its plugin directory), and any other MCP client.
 - **See what a connected AI can actually do**: [The thirteen tools](https://usemycontext.ai/docs/tools) - every tool, what it does, and the scope it requires.
-- **Point a repo at the right profile**: [Folder mapping (.umc)](https://usemycontext.ai/docs/folder-mapping) - bind a folder to one of your projects, in coding tools with our plugin installed.
+- **Point a repo at the right context**: [Folder mapping (.umc)](https://usemycontext.ai/docs/folder-mapping) - bind a folder to one of your projects, in coding tools with our plugin installed.
 - **Feed a tool that reads files, not MCP**: [Session starter (usemycontext pull)](https://usemycontext.ai/docs/cli-pull) - one command writes your context to a local file any AI tool can read at startup.
 - **Evaluate the security model**: [Security](https://usemycontext.ai/docs/security) - OAuth 2.1 with PKCE, per-tool scopes, audited reads, server-enforced revocation, and the structurally blind public surface, written for IT admins.
 - **Understand plans and limits**: [Plans and limits](https://usemycontext.ai/docs/plans) - what Free, Personal and Business include, plus credits.
