@@ -68,9 +68,9 @@ On the Cloud page you can also copy files in from other services. We copy the fi
 | Service | Plans | How |
 | --- | --- | --- |
 | Dropbox | Every plan, Free included | Choose files in Dropbox's own picker. To update a file, choose it again. |
-| Google Drive | Personal and Business | Sign in with Google and pick files. Press Refresh to copy in newer versions. |
-| kDrive | Personal and Business | Paste a kDrive API token, then pick files. Refresh as above. |
-| Notion | Personal and Business | Paste a Notion integration token, then pick pages. Refresh as above. |
+| Google Drive | Every plan | Sign in with Google and pick files. Press Refresh to copy in newer versions. |
+| kDrive | Every plan | Paste a kDrive API token, then pick files. Refresh as above. |
+| Notion | Every plan | Paste a Notion integration token, then pick pages. Refresh as above. |
 
 Copied files count toward your project's storage. To remove one, choose Disconnect in its menu on the Cloud page: the copy leaves this project and your file at the service is not touched.
 
