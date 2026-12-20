@@ -7,7 +7,7 @@ sidebar:
 
 ## Three steps, once
 
-UseMyContext is the [AI Context Manager](https://usemycontext.ai/glossary) you own. Setting it up takes three steps.
+UseMyContext.ai is the [AI Context Manager](https://usemycontext.ai/glossary) you own: bring your data, we run the intelligence, and you use it everywhere. Setting it up takes three steps.
 
 1. **Sign in.** Email and a one-time code. No password, no API key.
 2. **Add context.** Write or upload what your AI should know, and approve it. How: [Add your context](https://usemycontext.ai/docs/add-context).

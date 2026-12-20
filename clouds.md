@@ -15,7 +15,7 @@ Everything starts on the Cloud page at [usemycontext.ai](https://usemycontext.ai
 | Dropbox | Files: the folders you choose, or all of it | - |
 | Google | Drive: only the files you pick | Calendar sign-in, Gmail, Tasks |
 | Infomaniak | kDrive: the folders you choose, or all of it. You connect with a token you paste. An Infomaniak token can also write; we only read. | kSuite Calendar, kSuite Mail |
-| Notion | Pages you share with UseMyContext | Databases |
+| Notion | Pages you share with UseMyContext.ai | Databases |
 | Apple | Calendar, by private link | iCloud Drive, Notes, Mail, Reminders |
 | Microsoft | Outlook Calendar, by private link | OneDrive, OneNote, Outlook, To Do |
 | Proton | Calendar, by private link | Drive, Mail |

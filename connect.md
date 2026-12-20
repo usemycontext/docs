@@ -32,7 +32,7 @@ The fastest path is the Claude Directory - one click, no URL to paste.
 <!-- SCREENSHOT: the Claude Directory "Connect" button on the UseMyContext.ai listing goes here (added later - do not insert a placeholder image). -->
 2. Approve the OAuth screen that opens in your browser, then sign in with your email and the code we send. That is the whole setup.
 
-In a chat, open the tools menu and make sure UseMyContext is enabled. Full walkthrough: [How do I connect Claude to UseMyContext?](https://usemycontext.ai/blog/connect-claude)
+In a chat, open the tools menu and make sure UseMyContext.ai is enabled. Full walkthrough: [How do I connect Claude to UseMyContext.ai?](https://usemycontext.ai/blog/connect-claude)
 
 Prefer to add it manually? Open Settings, then Connectors, choose "Add custom connector", enter `https://mcp.usemycontext.ai/mcp`, and approve the OAuth screen. It reaches the same server and the same account.
 
@@ -45,7 +45,7 @@ Prefer to add it manually? Open Settings, then Connectors, choose "Add custom co
 
 UseMyContext.ai is published in the [ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6a62cbc0ff488191890ba6370456e73e), so there is nothing to paste. Open that link and click "Install plugin", or find it from inside ChatGPT: Settings, then Plugins, then "Browse plugins", search for `usemycontext`, open the UseMyContext.ai result and click "Install plugin". Sign in with your email and code when ChatGPT asks, then pull it into any chat with `@UseMyContext`.
 
-Prefer to add it by hand, or on an older ChatGPT? On paid plans, open Settings, then Apps, open Advanced settings and turn on Developer mode. Back in Apps click "Create app", name it UseMyContext, paste `https://mcp.usemycontext.ai/mcp` as the Connection, and click Create to sign in. On older versions this lives under Settings, then Connectors. It reaches the same server and the same account.
+Prefer to add it by hand, or on an older ChatGPT? On paid plans, open Settings, then Apps, open Advanced settings and turn on Developer mode. Back in Apps click "Create app", name it UseMyContext.ai, paste `https://mcp.usemycontext.ai/mcp` as the Connection, and click Create to sign in. On older versions this lives under Settings, then Connectors. It reaches the same server and the same account.
 
 Two ChatGPT habits keep answers accurate. Tag the app in each message that should use your context - type `@UseMyContext` or pick it from the plus menu; untagged replies answer from ChatGPT's own memory, not your profile. And a connection reads one profile at a time - your active one by default - so facts on your other profiles stay out of scope until you ask for a profile by its @handle or switch profiles at [usemycontext.ai](https://usemycontext.ai).
 
@@ -53,7 +53,7 @@ Two ChatGPT habits keep answers accurate. Tag the app in each message that shoul
 
 Read this first: consumer Gemini only accepts a custom MCP server through Gemini Spark's custom apps, and Google gates that. You must be 18 or over and in the US, signed in with a personal Google Account (work and school accounts are excluded), on a paid Spark tier, with Keep Activity on, and you can only add it from a desktop browser. If that is not you, there is no consumer Gemini route today - use Gemini CLI instead (its section is under Coding tools below), which has none of these conditions.
 
-If it is you: on a computer, open gemini.google.com, then Settings & help, then Connected Apps. Under "Custom apps for Spark" choose "Add a custom app link to get started", enter `https://mcp.usemycontext.ai/mcp`, and click Next. UseMyContext opens its sign-in; sign in with your email and the code we send. Once connected from the web, Google says the connection also works in the Gemini mobile app.
+If it is you: on a computer, open gemini.google.com, then Settings & help, then Connected Apps. Under "Custom apps for Spark" choose "Add a custom app link to get started", enter `https://mcp.usemycontext.ai/mcp`, and click Next. UseMyContext.ai opens its sign-in; sign in with your email and the code we send. Once connected from the web, Google says the connection also works in the Gemini mobile app.
 
 What does not work: the Gemini app's own Settings, then Connectors (or Extensions), has no place to add a custom MCP server. This page said otherwise until 2 August 2026 and it was wrong. The steps above are Google's own, from its help page for custom apps for Spark, read 28 July 2026; we have not been able to walk them ourselves because they need a US personal account on a paid Spark tier. If Gemini asks you for a client ID and secret, it did not pick up our automatic registration - tell us and we will fix it.
 
@@ -78,7 +78,7 @@ Then run `/mcp`, pick `usemycontext`, and choose Authenticate to sign in. Prefer
 
 ### Cursor
 
-The fastest path is the **Add to Cursor** button, which you will find on the Connect page inside the app and on the last step of setup. It opens Cursor with UseMyContext already filled in: click Install, then sign in with your email and the code we send. Nothing to paste.
+The fastest path is the **Add to Cursor** button, which you will find on the Connect page inside the app and on the last step of setup. It opens Cursor with UseMyContext.ai already filled in: click Install, then sign in with your email and the code we send. Nothing to paste.
 
 Prefer to add it by hand? Add the server to your `mcp.json` (a remote server needs only `url`, no `type`), then connect under Cursor Settings, Tools and MCP Servers, and sign in when Cursor opens the browser:
 
@@ -96,7 +96,7 @@ Our Cursor plugin, which adds the `/umc` skill and [folder mapping](https://usem
 
 ### VS Code
 
-Open the Command Palette (`Cmd+Shift+P` or `Ctrl+Shift+P`) and run "MCP: Add Server". Choose HTTP, paste `https://mcp.usemycontext.ai/mcp`, name it UseMyContext, and pick Global (or Workspace), then sign in in-editor. Editing `.vscode/mcp.json` by hand uses a `servers` block:
+Open the Command Palette (`Cmd+Shift+P` or `Ctrl+Shift+P`) and run "MCP: Add Server". Choose HTTP, paste `https://mcp.usemycontext.ai/mcp`, name it UseMyContext.ai, and pick Global (or Workspace), then sign in in-editor. Editing `.vscode/mcp.json` by hand uses a `servers` block:
 
 ```json
 {
@@ -122,7 +122,7 @@ Sign in over OAuth with `codex mcp login usemycontext`. No OAuth? Add `bearer_to
 
 ### Cline
 
-In Cline, open the MCP Servers icon, then Remote Servers, then Edit Configuration. Add UseMyContext as a `streamableHttp` server. Cline's OAuth over Streamable HTTP is still patchy, so it uses an access token in an `Authorization: Bearer` header:
+In Cline, open the MCP Servers icon, then Remote Servers, then Edit Configuration. Add UseMyContext.ai as a `streamableHttp` server. Cline's OAuth over Streamable HTTP is still patchy, so it uses an access token in an `Authorization: Bearer` header:
 
 ```json
 {
@@ -140,9 +140,9 @@ The quickest path is our open-source extension, installed with one command:
 gemini extensions install https://github.com/usemycontext/gemini-cli-extension
 ```
 
-Start `gemini`, and the first UseMyContext tool call opens the browser sign-in. The extension also tells Gemini to use your [folder mapping](https://usemycontext.ai/docs/folder-mapping). Details: [gemini-cli-extension](https://github.com/usemycontext/gemini-cli-extension).
+Start `gemini`, and the first UseMyContext.ai tool call opens the browser sign-in. The extension also tells Gemini to use your [folder mapping](https://usemycontext.ai/docs/folder-mapping). Details: [gemini-cli-extension](https://github.com/usemycontext/gemini-cli-extension).
 
-Prefer the plain server without the extension? Open `~/.gemini/settings.json` and add UseMyContext under `mcpServers`, using `httpUrl` for a remote Streamable HTTP server:
+Prefer the plain server without the extension? Open `~/.gemini/settings.json` and add UseMyContext.ai under `mcpServers`, using `httpUrl` for a remote Streamable HTTP server:
 
 ```json
 {
@@ -156,11 +156,11 @@ Start `gemini` and it opens the browser sign-in. If it cannot sign in over OAuth
 
 ### Goose
 
-In Goose, open Settings, then Extensions, then "Add custom extension". Set Type to Streamable HTTP, name it UseMyContext, and set the endpoint to `https://mcp.usemycontext.ai/mcp`. Goose's OAuth discovery cannot reach us yet, so add one Request Header: name `Authorization`, value `Bearer YOUR_TOKEN` (the word Bearer, a space, then an access token from the app's Connect page).
+In Goose, open Settings, then Extensions, then "Add custom extension". Set Type to Streamable HTTP, name it UseMyContext.ai, and set the endpoint to `https://mcp.usemycontext.ai/mcp`. Goose's OAuth discovery cannot reach us yet, so add one Request Header: name `Authorization`, value `Bearer YOUR_TOKEN` (the word Bearer, a space, then an access token from the app's Connect page).
 
 ### OpenCode
 
-Open `opencode.json` (or `opencode.jsonc`) and add UseMyContext under the `mcp` block as a `remote` server:
+Open `opencode.json` (or `opencode.jsonc`) and add UseMyContext.ai under the `mcp` block as a `remote` server:
 
 ```json
 {
@@ -209,7 +209,7 @@ Where we have to stop being specific: Orca does not publish a config-file shape 
 
 ### Antigravity
 
-Antigravity is Google's agent IDE. Add UseMyContext from Settings, then Customizations, then Installed MCP Servers, and click "Add MCP". To edit the config by hand, open `mcp_config.json`:
+Antigravity is Google's agent IDE. Add UseMyContext.ai from Settings, then Customizations, then Installed MCP Servers, and click "Add MCP". To edit the config by hand, open `mcp_config.json`:
 
 ```json
 {
@@ -221,13 +221,13 @@ Antigravity is Google's agent IDE. Add UseMyContext from Settings, then Customiz
 }
 ```
 
-Mind the key name. A remote server must use `serverUrl`; Antigravity's docs say the legacy `url` and `httpUrl` fields are not supported, so a block copied from the Cursor or Gemini CLI sections above will not connect here. Antigravity handles OAuth automatically for servers that support dynamic client registration, which ours does, so sign in with your email and the code we send. If it does not prompt, open Agent Settings, then Customizations, and click Authenticate beside UseMyContext.
+Mind the key name. A remote server must use `serverUrl`; Antigravity's docs say the legacy `url` and `httpUrl` fields are not supported, so a block copied from the Cursor or Gemini CLI sections above will not connect here. Antigravity handles OAuth automatically for servers that support dynamic client registration, which ours does, so sign in with your email and the code we send. If it does not prompt, open Agent Settings, then Customizations, and click Authenticate beside UseMyContext.ai.
 
 ## Anything else
 
 ### Any MCP client
 
-In any MCP-capable client, add a remote or custom MCP server (Streamable HTTP) and paste `https://mcp.usemycontext.ai/mcp`. If the client speaks OAuth over MCP, UseMyContext opens its sign-in (your email and a one-time code). If it does not, send an `Authorization: Bearer YOUR_TOKEN` header with an access token from the app's Connect page. Some clients name the fields differently: `type` may be called `transport`, and some need only `url`. Whatever the client, the server address is always `https://mcp.usemycontext.ai/mcp` - if a listing points anywhere else, it is not us.
+In any MCP-capable client, add a remote or custom MCP server (Streamable HTTP) and paste `https://mcp.usemycontext.ai/mcp`. If the client speaks OAuth over MCP, UseMyContext.ai opens its sign-in (your email and a one-time code). If it does not, send an `Authorization: Bearer YOUR_TOKEN` header with an access token from the app's Connect page. Some clients name the fields differently: `type` may be called `transport`, and some need only `url`. Whatever the client, the server address is always `https://mcp.usemycontext.ai/mcp` - if a listing points anywhere else, it is not us.
 
 ### Apple Shortcuts
 

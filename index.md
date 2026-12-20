@@ -1,15 +1,19 @@
 ---
 title: Documentation
-description: UseMyContext is the AI Context Manager you own. How to add your context, connect any AI client over MCP, the thirteen tools, the CLI, security and plans.
+description: UseMyContext.ai is the AI Context Manager you own. How to add your context, connect any AI client over MCP, the thirteen tools, the CLI, security and plans.
 sidebar:
   label: Overview
 ---
 
 ## Your context, your control
 
-UseMyContext is the [AI Context Manager](https://usemycontext.ai/glossary) you own.
+UseMyContext.ai is the [AI Context Manager](https://usemycontext.ai/glossary) you own.
 
-One place holds the working picture of you - who you are, what you are working on, how you like things done - and any AI client reads it over MCP ([the Model Context Protocol](https://modelcontextprotocol.io/)). You write and approve it once; every connected client starts each conversation already knowing it.
+1. **Bring your data.** Write it yourself (who you are, how you work, your notes and files), connect the clouds where it already lives (Dropbox, Google Drive, kDrive, Notion, your calendar), or both. Your originals stay where they are.
+2. **We run the intelligence.** Always-on AI works on your context ahead of time - it indexes, connects and summarises it and keeps it current - and keeps it private. You shape it: add to it, correct it, approve what your AIs suggest, and watch it grow. Nothing is saved without your yes.
+3. **Use it everywhere.** Through MCP ([the Model Context Protocol](https://modelcontextprotocol.io/)) in Claude, ChatGPT, Cursor and Gemini CLI, through your browser's AI, through our SDK and API in your own apps, on Cloudflare agents, or in a custom app we build with you.
+
+Plans: Free (unlimited projects, 100 MB, reads your clouds), Personal $25/month or $20/month billed yearly (1 GB, checked every 2 hours, copies files in), Business $100/month for each person (Personal plus intelligence tools set up for your work) and Enterprise at custom pricing (custom apps and integrations, team rollout, priority support; talk to us at hello@usemycontext.ai). Optional credit packs run from $10 to $1,000, one time or each month, and last 6 months. Details: [Plans](https://usemycontext.ai/docs/plans).
 
 The public surface holds no data of its own. The four internet-facing doors declare zero storage bindings - no database, no file store, no search index - so there is nothing in them to browse or breach. They can only relay a signed request inward to the one service that holds your data, and only ever for the account whose token signed it. Everything below follows from that.
 
@@ -95,7 +99,7 @@ A connected AI sees exactly thirteen MCP tools. Twelve are reads (including `sea
 | --- | --- | --- | --- |
 | `profile` | Reads your compiled profile, built only from facts you gave or accepted. | Read | `profile:read` |
 | `list_profiles` | Lists your own profiles (projects) with each one's name, @handle, and privacy status, and marks which one a connection reads. Metadata only. | Read | `profile:read` |
-| `info` | Explains what UseMyContext is, what a connection can and cannot do, and where to manage your account. Static public information only. | Read | `profile:read` |
+| `info` | Explains what UseMyContext.ai is, what a connection can and cannot do, and where to manage your account. Static public information only. | Read | `profile:read` |
 | `account` | Reports your current plan, projects and storage used against your limits, and where to upgrade. Metadata only. | Read | `profile:read` |
 | `list_files` | Lists your files: uploaded, copied in, or in a cloud you connected for reading (names and metadata only). | Read | `files:read` |
 | `search_files` | Finds your documents by filename or metadata. | Read | `files:read` |
@@ -117,31 +121,31 @@ A connected AI sees exactly thirteen MCP tools. Twelve are reads (including `sea
 - **Point a repo at the right profile**: [Folder mapping (.umc)](https://usemycontext.ai/docs/folder-mapping) - bind a folder to one of your projects, in coding tools with our plugin installed.
 - **Feed a tool that reads files, not MCP**: [Session starter (usemycontext pull)](https://usemycontext.ai/docs/cli-pull) - one command writes your context to a local file any AI tool can read at startup.
 - **Evaluate the security model**: [Security](https://usemycontext.ai/docs/security) - OAuth 2.1 with PKCE, per-tool scopes, audited reads, server-enforced revocation, and the structurally blind public surface, written for IT admins.
-- **Understand plans and limits**: [Plans and limits](https://usemycontext.ai/docs/plans) - what Free and Premium include, and where Teams fits.
+- **Understand plans and limits**: [Plans and limits](https://usemycontext.ai/docs/plans) - what Free, Personal and Business include, plus credits.
 - **Put your public card on a site**: [Embed](https://usemycontext.ai/docs/embed) - a two-line snippet to embed your public context, plus the signup widget, with no tracking.
-- **Use it from Cloudflare**: [Cloudflare](https://usemycontext.ai/docs/cloudflare) - add UseMyContext to a company MCP server portal (Cloudflare One) or try it in Cloudflare's AI Playground.
+- **Use it from Cloudflare**: [Cloudflare](https://usemycontext.ai/docs/cloudflare) - add UseMyContext.ai to a company MCP server portal (Cloudflare One) or try it in Cloudflare's AI Playground.
 
 ## Frequently asked questions
 
-### Does UseMyContext require a local API key?
+### Does UseMyContext.ai require a local API key?
 
-No. UseMyContext authenticates with browser-based OAuth 2.1 using PKCE, so there is no API key to generate, paste, or rotate.
+No. UseMyContext.ai authenticates with browser-based OAuth 2.1 using PKCE, so there is no API key to generate, paste, or rotate.
 
-### Which transport protocol does UseMyContext use?
+### Which transport protocol does UseMyContext.ai use?
 
-UseMyContext runs as a remote Model Context Protocol (MCP) server over Streamable HTTP, the transport also described as Server-Sent Events (SSE) and HTTP POST, at `https://mcp.usemycontext.ai/mcp`.
+UseMyContext.ai runs as a remote Model Context Protocol (MCP) server over Streamable HTTP, the transport also described as Server-Sent Events (SSE) and HTTP POST, at `https://mcp.usemycontext.ai/mcp`.
 
-### Which AI clients can connect to UseMyContext?
+### Which AI clients can connect to UseMyContext.ai?
 
 Claude on the web and desktop, Claude Code, Cursor, Gemini CLI, OpenCode, ChatGPT (one click from its plugin directory), and any other MCP client that speaks Streamable HTTP. Every client reads the same account and the same profile.
 
-### Do I need a browser extension to use UseMyContext?
+### Do I need a browser extension to use UseMyContext.ai?
 
 No. A connected assistant reads your context natively over MCP, so there is nothing to install beyond adding the server in your client's connector settings.
 
 ## More
 
 - [Support](https://usemycontext.ai/support): how to reach us, and the common set-up guides.
-- [Privacy policy](https://usemycontext.ai/privacy): what UseMyContext holds, what it cannot read, and your rights.
+- [Privacy policy](https://usemycontext.ai/privacy): what UseMyContext.ai holds, what it cannot read, and your rights.
 - [GitHub](https://github.com/usemycontext): plugin sources and per-client configuration examples.
 - [usemycontext on npm](https://www.npmjs.com/package/usemycontext): a typed client and React hook for building your own app over MCP.

@@ -1,20 +1,20 @@
-# UseMyContext documentation
+# UseMyContext.ai documentation
 
-This repository mirrors the documentation for [UseMyContext](https://usemycontext.ai), the AI Context
+This repository mirrors the documentation for [UseMyContext.ai](https://usemycontext.ai), the AI Context
 Manager you own. The rendered, canonical docs live at
 **[usemycontext.ai/docs](https://usemycontext.ai/docs)** - read them there for the best
 experience (sidebar navigation, working cross-links, search engines and AI crawlers are
 pointed there too).
 
 **Try it in 30 seconds - no signup.** Sign in as `demo@usemycontext.ai` with code `424242`
-(fixed - no email access needed). A shared, read-only demo account with a full profile,
+(fixed - no email access needed). A shared, read-only demo account with a full context,
 files, and a shared context. Docs: https://usemycontext.ai/docs
 
 ## Pages
 
 | Page | What it covers |
 |---|---|
-| [index.md](./index.md) | Overview: what UseMyContext is, the universal MCP configuration, where to go next |
+| [index.md](./index.md) | Overview: what UseMyContext.ai is, the universal MCP configuration, where to go next |
 | [basics.md](./basics.md) | New to this? MCP, context layers, and why you do not need to be a developer |
 | [getting-started.md](./getting-started.md) | Create an account and make your first connection |
 | [add-context.md](./add-context.md) | What you can add (facts, files, calendars, copied-in storage), projects and @handles, who can see each project |
@@ -24,9 +24,9 @@ files, and a shared context. Docs: https://usemycontext.ai/docs
 | [folder-mapping.md](./folder-mapping.md) | Bind a folder to one of your projects with a `.umc` marker (needs our plugin for your coding tool) |
 | [cli-pull.md](./cli-pull.md) | `npx usemycontext pull`: write your context to a local file any AI tool can read at startup |
 | [security.md](./security.md) | OAuth 2.1 with PKCE, per-tool scopes, audited reads, revocation, the blind surface |
-| [plans.md](./plans.md) | What Free, Premium and Team include |
+| [plans.md](./plans.md) | What Free, Personal, Business and Enterprise include, plus credit packs |
 | [embed.md](./embed.md) | Put your public context card, or the signup widget, on any web page |
-| [cloudflare.md](./cloudflare.md) | Use UseMyContext from a Cloudflare One MCP server portal or Cloudflare's AI Playground |
+| [cloudflare.md](./cloudflare.md) | Use UseMyContext.ai from a Cloudflare One MCP server portal or Cloudflare's AI Playground |
 
 ## About this mirror
 

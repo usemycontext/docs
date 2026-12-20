@@ -1,6 +1,6 @@
 ---
 title: Add your context
-description: What you can put into UseMyContext - facts, a short interview, your resume, links, files, calendars, the Dropbox, Google Drive, kDrive and Notion files and pages your AI reads where they are, and copied-in files from Dropbox, Google Drive, kDrive and Notion - plus projects, @handles, who can see each project, and how your AI's suggestions reach you.
+description: What you can put into UseMyContext.ai - facts, a short interview, your resume, links, files, calendars, the Dropbox, Google Drive, kDrive and Notion files and pages your AI reads where they are, and copied-in files from Dropbox, Google Drive, kDrive and Notion - plus projects, @handles, who can see each project, and how your AI's suggestions reach you.
 sidebar:
   label: Add your context
   order: 3
@@ -35,7 +35,7 @@ Drop a file on your Profile page, use Attach file, or press **+ Add files** on t
 | Images (.png, .jpg, .webp) | The text in a picture, like a screenshot or a photo of a page, is read so your AI can search it (for pictures up to 10 MB). |
 | Calendar (.ics) | An export from Google, Apple or Outlook Calendar. See [Calendars](#calendars). |
 
-CSV, text, image and calendar files can be up to 20 MB each. Other file types are not accepted. Every file counts toward the storage of the project it is in (see [Projects](#projects)).
+CSV, text, image and calendar files can be up to 20 MB each. Other file types are not accepted. Every file counts toward your account's storage, one pool for all your projects (see [Projects](#projects)).
 
 ## Calendars
 
@@ -55,7 +55,7 @@ On the Cloud page, press **+ Add a cloud** and connect Dropbox, Google Drive, kD
 | Dropbox | The folders you choose, or your whole Dropbox. |
 | Google Drive | Only the files you pick. |
 | kDrive | The folders you choose, or your whole kDrive. You connect with a kDrive token you paste. |
-| Notion | The pages you share with UseMyContext when you sign in with Notion. |
+| Notion | The pages you share with UseMyContext.ai when you sign in with Notion. |
 
 We keep the text your AI reads, never the files themselves, and we never change anything in your cloud. We pick up changes on our own, normally within a day, and when you press **Check now**. Scanned PDFs (no text) and very large files are not read. Disconnecting a cloud, or removing a folder or file from your choices, deletes the text we kept. The [privacy policy](https://usemycontext.ai/privacy) has the details.
 
@@ -68,9 +68,9 @@ On the Cloud page you can also copy files in from other services. We copy the fi
 | Service | Plans | How |
 | --- | --- | --- |
 | Dropbox | Every plan, Free included | Choose files in Dropbox's own picker. To update a file, choose it again. |
-| Google Drive | Premium, or a member of a paid Team | Sign in with Google and pick files. Press Refresh to copy in newer versions. |
-| kDrive | Premium, or a member of a paid Team | Paste a kDrive API token, then pick files. Refresh as above. |
-| Notion | Premium, or a member of a paid Team | Paste a Notion integration token, then pick pages. Refresh as above. |
+| Google Drive | Personal and Business | Sign in with Google and pick files. Press Refresh to copy in newer versions. |
+| kDrive | Personal and Business | Paste a kDrive API token, then pick files. Refresh as above. |
+| Notion | Personal and Business | Paste a Notion integration token, then pick pages. Refresh as above. |
 
 Copied files count toward your project's storage. To remove one, choose Disconnect in its menu on the Cloud page: the copy leaves this project and your file at the service is not touched.
 
@@ -78,12 +78,7 @@ Copied files count toward your project's storage. To remove one, choose Disconne
 
 A project is one profile: its own facts, its own files and its own summary. Keep work and personal apart, or make one per client.
 
-| Plan | Projects | Storage |
-| --- | --- | --- |
-| Free | 2 | 20 MB per project (40 MB across 2 projects) |
-| Premium | 10 | 100 MB per project (1 GB across 10 projects) |
-
-Team details are on [Plans and limits](https://usemycontext.ai/docs/plans).
+Projects are unlimited on every plan. Your storage is one pool for the whole account: 100 MB on Free, 1 GB on Personal. Plan details are on [Plans and limits](https://usemycontext.ai/docs/plans).
 
 Every project has its own **@handle**, which you choose when you create it: 3 to 30 characters, and no one else can have it. It is how an AI points at that project, for example "read my profile @my-work". A handle never changes, even if you rename the project, and it stays yours even if you delete the project. Only deleting your whole account frees it.
 
@@ -98,7 +93,6 @@ Every project starts private. Press Share on the project to choose who else can 
 | Private | Only you and the AI apps you connect. |
 | Specific people | People you invite by email. They read the summary only, never your facts or files, and nothing flows back. Stop sharing any time. |
 | Public | Anyone with the link to your public page. It is also listed in the public directory, and other members can read it from their AI. They read the summary only. |
-| Team | On a paid team, the teammates in your team. They read the summary only. |
 
 People you share with read it from their own AI, through the `shared_context` tool (see [The thirteen tools](https://usemycontext.ai/docs/tools)).
 
@@ -119,4 +113,4 @@ Nothing an AI does ever touches your files.
 - Every cloud and calendar you can connect, what works today and what is coming: [Clouds](https://usemycontext.ai/docs/clouds).
 - Connect your AI: [Connect your client](https://usemycontext.ai/docs/connect).
 - See every tool a connected AI can use: [The thirteen tools](https://usemycontext.ai/docs/tools).
-- Plans, storage and teams: [Plans and limits](https://usemycontext.ai/docs/plans).
+- Plans, storage and credits: [Plans and limits](https://usemycontext.ai/docs/plans).
