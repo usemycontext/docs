@@ -42,9 +42,9 @@ Go to [Getting started](https://usemycontext.ai/docs/getting-started) to make yo
 
 MCP stands for the Model Context Protocol, an open standard for connecting an AI assistant to sources of context you approve.
 
-### Which AI assistants can read my UseMyContext.ai profile?
+### Which AI assistants can read my UseMyContext.ai context?
 
-Any assistant that [supports MCP](https://modelcontextprotocol.io/clients), including Claude and ChatGPT, plus coding tools like Gemini CLI and Cursor. You connect once and each one reads the same profile.
+Any assistant that [supports MCP](https://modelcontextprotocol.io/clients), including Claude and ChatGPT, plus coding tools like Gemini CLI and Cursor. You connect once and each one reads the same context.
 
 ### Do I need to know how to code to use UseMyContext.ai?
 
