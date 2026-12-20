@@ -14,8 +14,8 @@ Your AI gets two things: a short summary built from your facts, which it reads f
 
 | Way | What happens |
 | --- | --- |
-| Type a fact | The box on your Profile page says "Add a fact, paste a link, or drop a file". Type one thing about you and press Add. Edit or delete any fact later. |
-| Write a few sentences | On a new, empty profile, say what the profile is for and who you are. We turn it into short facts you can edit, using only what you said. |
+| Type a fact | The box on your Context page says "Add a fact, paste a link, or drop a file". Type one thing about you and press Add. Edit or delete any fact later. |
+| Write a few sentences | On a new, empty context, say what the context is for and who you are. We turn it into short facts you can edit, using only what you said. |
 | Answer a short interview | Let Your Bot interview you: it asks one easy question at a time and turns your answers into facts. |
 | Add your resume or a personal statement | Pick the file, check the facts we pull out of it, edit them, then save. The file itself is kept with your files too. |
 | Paste a link | Paste a web address (your site, a profile page) in the same box. We read the page and save a short summary of it as a fact. |
@@ -23,7 +23,7 @@ Your AI gets two things: a short summary built from your facts, which it reads f
 
 ## Upload files
 
-Drop a file on your Profile page, use Attach file, or press **+ Add files** on the Files page. Your AI can then list, search and read it, and answer from it with the passage it used.
+Drop a file on your Context page, use Attach file, or press **+ Add files** on the Files page. Your AI can then list, search and read it, and answer from it with the passage it used.
 
 | File | Notes |
 | --- | --- |
@@ -76,11 +76,11 @@ Copied files count toward your project's storage. To remove one, choose Disconne
 
 ## Projects
 
-A project is one profile: its own facts, its own files and its own summary. Keep work and personal apart, or make one per client.
+A project is one context: its own facts, its own files and its own summary. Keep work and personal apart, or make one per client.
 
 Projects are unlimited on every plan. Your storage is one pool for the whole account: 100 MB on Free, 1 GB on Personal. Plan details are on [Plans and limits](https://usemycontext.ai/docs/plans).
 
-Every project has its own **@handle**, which you choose when you create it: 3 to 30 characters, and no one else can have it. It is how an AI points at that project, for example "read my profile @my-work". A handle never changes, even if you rename the project, and it stays yours even if you delete the project. Only deleting your whole account frees it.
+Every project has its own **@handle**, which you choose when you create it: 3 to 30 characters, and no one else can have it. It is how an AI points at that project, for example "read my context @my-work". A handle never changes, even if you rename the project, and it stays yours even if you delete the project. Only deleting your whole account frees it.
 
 A connected AI reads your active project unless it is pointed at another one, by its @handle in the chat or, in coding tools, with [folder mapping](https://usemycontext.ai/docs/folder-mapping). If you chose a single project when you connected, that connection always reads that project.
 
@@ -98,11 +98,11 @@ People you share with read it from their own AI, through the `shared_context` to
 
 ## How your AI adds to it
 
-A connected AI can suggest new facts with one tool, `suggest_update`. A suggestion does not change your profile: it waits on your Profile page, where you Accept or Ignore it, or Accept all when there are several.
+A connected AI can suggest new facts with one tool, `suggest_update`. A suggestion does not change your context: it waits on your Context page, where you Accept or Ignore it, or Accept all when there are several.
 
-The one exception is your first setup answers. On a new, private profile that you have not shared and that has no name, facts or waiting suggestions yet, the answers you give your AI to its setup question save straight to your profile, so you are set up in one chat. That is at most five short answers, within 30 minutes, from one AI app. Each shows in your activity under that app's name, and you can edit or delete it like any other fact. Everything after that waits for your approval.
+The one exception is your first setup answers. On a new, private context that you have not shared and that has no name, facts or waiting suggestions yet, the answers you give your AI to its setup question save straight to your profile, so you are set up in one chat. That is at most five short answers, within 30 minutes, from one AI app. Each shows in your activity under that app's name, and you can edit or delete it like any other fact. Everything after that waits for your approval.
 
-If your profile is still empty but suggestions are already waiting, the AI app that suggested them can show them to you in the chat. Say yes and it saves exactly the ones you said yes to, worded as shown. That works only on a private profile you have not shared, only for suggestions that app made at least 30 minutes earlier, and it counts toward the same five. Each one shows in your activity under that app's name. You can still review every waiting suggestion on your Profile page.
+If your context is still empty but suggestions are already waiting, the AI app that suggested them can show them to you in the chat. Say yes and it saves exactly the ones you said yes to, worded as shown. That works only on a private profile you have not shared, only for suggestions that app made at least 30 minutes earlier, and it counts toward the same five. Each one shows in your activity under that app's name. You can still review every waiting suggestion on your Context page.
 
 Neither exception applies while a cloud is connected for reading: then every suggestion, setup answers included, waits for your approval at usemycontext.ai.
 
