@@ -29,7 +29,7 @@ The script is loaded once per page; you can place as many `div.umc-profile` bloc
 
 ### It updates live
 
-The card reads your public context at load time, so when you edit your UseMyContext.ai profile and recompile, every page that embeds your handle shows the new version on its next load. There is nothing to re-paste or redeploy on the host site.
+The card reads your public context at load time, so when you edit your UseMyContext.ai context and recompile, every page that embeds your handle shows the new version on its next load. There is nothing to re-paste or redeploy on the host site.
 
 ### How viewers can pull it over MCP
 
