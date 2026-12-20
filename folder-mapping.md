@@ -1,19 +1,19 @@
 ---
 title: Folder mapping (.umc)
-description: Bind a repo to one of your projects with a .umc file, so a work folder reads your work profile and a side project reads your personal one. It works where our plugin for your coding tool is installed.
+description: Bind a repo to one of your projects with a .umc file, so a work folder reads your work context and a side project reads your personal one. It works where our plugin for your coding tool is installed.
 sidebar:
   label: Folder mapping
   order: 7
 ---
 
-A `.umc` file in a repo root binds that folder to one of your projects, so a work repo reads your work profile and a side project reads your personal one:
+A `.umc` file in a repo root binds that folder to one of your projects, so a work repo reads your work context and a side project reads your personal one:
 
 ```
 projectId=p2
 handle=@work
 ```
 
-`projectId` scopes the reads; `handle` is an optional readable label. Both values are shown on the project's page in the web app. With no `.umc` file, the folder reads your account's active profile.
+`projectId` scopes the reads; `handle` is an optional readable label. Both values are shown on the project's page in the web app. With no `.umc` file, the folder reads your account's active context.
 
 ## It needs our plugin
 
@@ -32,5 +32,5 @@ Install steps for Claude Code, OpenCode and Gemini CLI are on [Connect your clie
 
 You can still point a connection at one project:
 
-- **Name it in the chat.** Ask for the project by its @handle, for example "read my profile @work". This works on a connection to all your projects. See [The thirteen tools](https://usemycontext.ai/docs/tools).
+- **Name it in the chat.** Ask for the project by its @handle, for example "read my context @work". This works on a connection to all your projects. See [The thirteen tools](https://usemycontext.ai/docs/tools).
 - **Connect to one project only.** When you connect, choose a single project instead of all of them. Every read on that connection then uses that project.
