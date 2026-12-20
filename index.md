@@ -13,7 +13,7 @@ UseMyContext.ai is the [AI Context Manager](https://usemycontext.ai/glossary) yo
 2. **We run the intelligence.** Always-on AI works on your context ahead of time - it indexes, connects and summarises it and keeps it current - and keeps it private. You shape it: add to it, correct it, approve what your AIs suggest, and watch it grow. Nothing is saved without your yes.
 3. **Use it everywhere.** Through MCP ([the Model Context Protocol](https://modelcontextprotocol.io/)) in Claude, ChatGPT, Cursor and Gemini CLI, through your browser's AI, through our SDK and API in your own apps, on Cloudflare agents, or in a custom app we build with you.
 
-Plans: Free (unlimited projects, 100 MB, reads your clouds), Personal $25/month or $20/month billed yearly (1 GB, checked every 2 hours, copies files in), Business $100/month for each person (Personal plus intelligence tools set up for your work) and Enterprise at custom pricing (custom apps and integrations, team rollout, priority support; talk to us at hello@usemycontext.ai). Optional credit packs run from $10 to $1,000, one time or each month, and last 6 months. Details: [Plans](https://usemycontext.ai/docs/plans).
+Plans: Free (unlimited projects, 100 MB, reads your clouds and copies files in), Personal $25/month or $20/month billed yearly (1 GB, checked every 2 hours), Business $100/month for each person (Personal plus intelligence tools set up for your work) and Enterprise at custom pricing (custom apps and integrations, team rollout, priority support; talk to us at hello@usemycontext.ai). Optional credit packs run from $10 to $1,000, one time or each month, and last 6 months. Details: [Plans](https://usemycontext.ai/docs/plans).
 
 The public surface holds no data of its own. The four internet-facing doors declare zero storage bindings - no database, no file store, no search index - so there is nothing in them to browse or breach. They can only relay a signed request inward to the one service that holds your data, and only ever for the account whose token signed it. Everything below follows from that.
 
@@ -73,7 +73,7 @@ Every client below reaches the same remote MCP server over Streamable HTTP, the 
 | Claude (web and desktop) | Chat app | OAuth 2.1 (PKCE) |
 | ChatGPT (plugin directory) | Chat app | OAuth 2.1 (PKCE) |
 | Gemini | Chat app | OAuth 2.1 (PKCE), through Gemini Spark custom apps only (US, 18+, paid tier); not verified by us |
-| Perplexity | Chat app | Custom remote connectors, on Perplexity's paid plans; not verified by us |
+| Perplexity | Chat app | Our plugin, imported from GitHub; needs a paid Perplexity plan (Pro or Max); sign-in not verified by us yet |
 | Claude Code | Coding tool | OAuth 2.1 (PKCE) |
 | Cursor | Coding tool | OAuth 2.1 (PKCE) |
 | VS Code | Coding tool | OAuth 2.1 (PKCE) |
