@@ -9,7 +9,7 @@ You are on step 3 of three: **sign in**, **add context**, **connect**. If you ha
 
 **In Claude, ChatGPT or Cursor, this is one click** - UseMyContext.ai is listed in [Claude's connector directory](https://claude.ai/directory/connectors/usemycontext) and [ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6a62cbc0ff488191890ba6370456e73e), and Cursor has an **Add to Cursor** button on the Connect page inside the app, so there is no URL to paste. Everywhere else, you paste one address, once.
 
-Every client below reaches the same remote MCP server over Streamable HTTP, the same account, and the same profile:
+Every client below reaches the same remote MCP server over Streamable HTTP, the same account, and the same context:
 
 ```
 https://mcp.usemycontext.ai/mcp
