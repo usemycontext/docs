@@ -1,6 +1,6 @@
 ---
 title: Getting started
-description: Create your account inside the first OAuth approval, make your first connection, and try the read-only demo account before creating your own profile.
+description: Create your account inside the first OAuth approval, make your first connection, and try the read-only demo account before creating your own context.
 sidebar:
   order: 2
 ---
@@ -40,12 +40,12 @@ Using Claude on the web or desktop? That listing is our Community-tier Claude Di
 
 1. Pick your client on [Connect your client](https://usemycontext.ai/docs/connect) and add the server address `https://mcp.usemycontext.ai/mcp` (the universal JSON is on the [overview](https://usemycontext.ai/docs)).
 2. Approve the OAuth screen that opens in your browser.
-3. Your profile starts empty, and your AI sets it up right there in the chat: it first helps with whatever you came for, then makes one offer in your language, either a short draft of what it already knows about you to okay with one yes or, if it knows nothing yet, one easy question (what you do and what you are working on right now). On a private profile you have not shared, what you okay or answer saves straight to your profile, where you can edit or delete it any time (anything else your AI suggests later waits for your approval). Not in the mood? Say no and build it later at [usemycontext.ai](https://usemycontext.ai) instead: answer a short personalized interview, upload your documents, or connect your web presence - you review and approve what goes in either way. Files, uploads and settings always live at [usemycontext.ai](https://usemycontext.ai).
-4. From then on, every conversation in that client starts with your context. Ask it what it knows about you to see the profile in action.
+3. Your context starts empty, and your AI sets it up right there in the chat: it first helps with whatever you came for, then makes one offer in your language, either a short draft of what it already knows about you to okay with one yes or, if it knows nothing yet, one easy question (what you do and what you are working on right now). On a private profile you have not shared, what you okay or answer saves straight to your profile, where you can edit or delete it any time (anything else your AI suggests later waits for your approval). Not in the mood? Say no and build it later at [usemycontext.ai](https://usemycontext.ai) instead: answer a short personalized interview, upload your documents, or connect your web presence - you review and approve what goes in either way. Files, uploads and settings always live at [usemycontext.ai](https://usemycontext.ai).
+4. From then on, every conversation in that client starts with your context. Ask it what it knows about you to see your context in action.
 5. After connecting, add your clouds: on the Cloud page, press **+ Add a cloud** and connect Dropbox, Google Drive, kDrive or Notion, on every plan. How: [Clouds](https://usemycontext.ai/docs/clouds).
 
 Each connection appears on your Connect page, where you can revoke it (or all clients at once) at any time.
 
 ## Try the demo account
 
-Want to see a working profile before creating your own? Sign in with the demo account two ways: on the web at [usemycontext.ai](https://usemycontext.ai) (the "Try the live demo" button), or at the OAuth sign-in when you connect an MCP client to `https://mcp.usemycontext.ai/mcp`. Use `demo@usemycontext.ai` with code `424242`. It is a shared, read-only demo account.
+Want to see a working context before creating your own? Sign in with the demo account two ways: on the web at [usemycontext.ai](https://usemycontext.ai) (the "Try the live demo" button), or at the OAuth sign-in when you connect an MCP client to `https://mcp.usemycontext.ai/mcp`. Use `demo@usemycontext.ai` with code `424242`. It is a shared, read-only demo account.
